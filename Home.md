@@ -12,6 +12,7 @@ Currently, these placeholders only work __while the player is online.__
 * `%hyacinthhello_leave%` 
 
 All of these will return the message with only message formatting included 
+
 (ex. `&di am the printer`, NOT `§6»§e &di am the printer §6«`)
 
 ## Permissions
