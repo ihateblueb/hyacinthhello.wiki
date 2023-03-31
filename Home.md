@@ -11,11 +11,19 @@ Currently, these placeholders only work __while the player is online.__
 * `%hyacinthhello_death%` 
 * `%hyacinthhello_leave%`
 
-All of these will return the message with only message formatting included 
+All of these will return the message with only message formatting included. 
 
 (ex. `&di am the printer`, NOT `§6»§e &di am the printer §6«`)
 
-NOTE: Currently, you cannot fetch leave messages with placeholders in setups with DiscordSRV. DiscordSRV doesn't send the leave messages fast enough where the player is still offline, so it does not work in this setup. I'm looking into an alternative method where you can fetch placeholders for offline players, but this may take me a while to figure out.
+NOTE: You cannot fetch leave messages with the above placeholders in setups with DiscordSRV. DiscordSRV doesn't send the leave messages fast enough where the player is still offline, so it does not work in this setup. With v1.5.0 and above the following placeholders will work.
+
+* `%hyacinthhello_join_USERNAME%` 
+* `%hyacinthhello_death_USERNAME%` 
+* `%hyacinthhello_leave_USERNAME%` 
+
+All of these will return the message with only message formatting included. 
+
+(ex. `&di am the printer`, NOT `§6»§e &di am the printer §6«`)
 
 ## Permissions
 
