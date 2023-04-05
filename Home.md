@@ -3,6 +3,7 @@
 * `/joinmessage` (`/joinmsg`) - Set your join message.
 * `/deathmessage` (`/deathmsg`) - Set your death message.
 * `/leavemessage` (`/leavemsg`) - Set your leave message.
+* `/hyacinthhello reload` (`/hh reload`, `/hyacinth reload`) - Reload the plugin. 
 
 ## Placeholders
 
